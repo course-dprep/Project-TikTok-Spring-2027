@@ -1,0 +1,2 @@
+# TikTok-project-template
+This repository is the start for the Data preparation and programming skills group project about TikTok data! One group member should fork this repository and enable issues (settings -> General -> features -> Issues -> Creation allowed by: All users). This member should also invite the other members as collaborators (Settings → Collaborators)!
